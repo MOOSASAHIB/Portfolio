@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0E1424"/>
+      <stop offset="100%" style="stop-color:#070A13"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#D4AF37"/>
+      <stop offset="100%" style="stop-color:#E6C280"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="200" fill="url(#bg)" rx="8"/>
+  <!-- Cart icon -->
+  <g transform="translate(160, 50)">
+    <path d="M10 80 L25 20 H75 L60 65 H30 Z" fill="none" stroke="url(#gold)" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="35" cy="78" r="5" fill="#D4AF37"/>
+    <circle cx="55" cy="78" r="5" fill="#D4AF37"/>
+    <line x1="25" y1="20" x2="15" y2="5" stroke="#D4AF37" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- Items in cart -->
+    <rect x="35" y="35" width="8" height="20" rx="2" fill="#D4AF37" opacity="0.3"/>
+    <rect x="48" y="30" width="8" height="25" rx="2" fill="#D4AF37" opacity="0.5"/>
+  </g>
+  <text x="200" y="160" text-anchor="middle" fill="#E6C280" font-family="sans-serif" font-size="16" font-weight="600" letter-spacing="2">QUICKCART</text>
+  <text x="200" y="180" text-anchor="middle" fill="#9CA3AF" font-family="sans-serif" font-size="10">React Shopping Cart</text>
+</svg>
